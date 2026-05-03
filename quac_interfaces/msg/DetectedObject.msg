@@ -1,6 +1,5 @@
-string name
-string type
-
-builtin_interfaces/Time last_detection_stamp
+std_msgs/Header header
 
 geometry_msgs/Pose pose
+
+quac_interfaces/BoundingBox box
