@@ -1,5 +1,5 @@
 std_msgs/Header header
 
-geometry_msgs/Pose pose
+string type
 
-quac_interfaces/BoundingBox box
+geometry_msgs/Pose pose
